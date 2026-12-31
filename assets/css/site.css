@@ -772,3 +772,22 @@ a.vertical:hover { border-color: var(--orange); background: rgba(255,255,255,.07
   .legal-table td { padding: 5px 0; border: 0; }
   .legal-table td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
 }
+
+/* QMS: hero ekran görüntüsü, hero maddeleri, modül kartları */
+.hero-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 60px -34px rgba(22, 28, 45, .45);
+}
+.ticks.hero-ticks { border-top: 0; padding-top: 0; margin-top: 26px; }
+.ticks.hero-ticks li { font-size: 17px; }
+.module-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.module-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 22px; }
+.module-card .module-no { margin-bottom: 16px; }
+.module-card h3 { font-size: 18px; line-height: 1.25; margin-bottom: 6px; }
+.module-card p { font-size: 15px; }
+@media (max-width: 1080px) { .module-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .module-card { padding: 20px 16px; } }
