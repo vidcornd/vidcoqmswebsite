@@ -791,3 +791,22 @@ a.vertical:hover { border-color: var(--orange); background: rgba(255,255,255,.07
 .module-card p { font-size: 15px; }
 @media (max-width: 1080px) { .module-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .module-card { padding: 20px 16px; } }
+
+/* QMS: giriş düzeni, referans logoları, kalibrasyon vurgusu */
+.hero { padding-top: 28px; }
+.hero h1 { font-size: clamp(34px, 3.7vw, 48px); line-height: 1.1; }
+.refs { align-items: center; }
+.refs ul { align-items: center; gap: 18px 34px; }
+.refs li { opacity: 1; line-height: 0; }
+.refs img { height: 38px; width: auto; max-width: 132px; object-fit: contain; filter: grayscale(1); opacity: .72; transition: filter .2s, opacity .2s; }
+.refs li:hover img { filter: none; opacity: 1; }
+.module-feature {
+  display: flex; align-items: center; gap: 24px;
+  background: var(--white); border: 1px solid var(--plum); border-left-width: 5px;
+  border-radius: var(--radius); padding: 24px 28px; margin-bottom: 20px;
+}
+.module-feature-tag { flex: none; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--orange); border: 1px solid rgba(244,115,42,.5); border-radius: 6px; padding: 2px 8px; }
+.module-feature h3 { font-size: 22px; margin-bottom: 6px; }
+.module-feature p { font-size: 16px; }
+@media (max-width: 1080px) { .hero h1 { font-size: clamp(30px, 6vw, 52px); } }
+@media (max-width: 760px) { .module-feature { flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px 18px; } .refs img { height: 30px; max-width: 104px; } }
