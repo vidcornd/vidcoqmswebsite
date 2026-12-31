@@ -77,7 +77,7 @@
   var form = demo.querySelector('.demo-form');
   var errorBox = form.querySelector('.form-error');
   var submit = form.querySelector('button[type=submit]');
-  var WA = '<a href="https://wa.me/905325661114" target="_blank" rel="noopener">WhatsApp</a>';
+  var WA = '<a href="https://wa.me/905354906076" target="_blank" rel="noopener">WhatsApp</a>';
   var fail = function (html) { errorBox.innerHTML = html; errorBox.hidden = false; };
   form.elements.t.value = Date.now();
 

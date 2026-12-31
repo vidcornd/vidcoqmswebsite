@@ -229,7 +229,7 @@ function emailHtml(f, when, source) {
 }
 
 const SITE = 'https://qms.vidco.com.tr';
-const WHATSAPP = 'https://wa.me/905325661114?text=' + encodeURIComponent('Merhaba, Vidco QMS demo talebim hakkında yazıyorum.');
+const WHATSAPP = 'https://wa.me/905354906076?text=' + encodeURIComponent('Merhaba, Vidco QMS demo talebim hakkında yazıyorum.');
 
 function confirmText(f) {
   return [
